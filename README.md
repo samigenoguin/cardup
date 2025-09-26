@@ -20,7 +20,6 @@ python cardup.py
 ## 🛠️ Tech Stack
 - Python 3.x
 - Tkinter (GUI)
-- JSON (for card storage)
 
 ## 🤝 Contributing
 Pull requests are welcome!  
